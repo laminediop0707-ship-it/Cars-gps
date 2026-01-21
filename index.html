@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🗺️ NaviQuest - Cahier des Charges GPS Complet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🗺️🚗 NaviQuest - Cahier des Charges GPS COMPLET 2026</h1>
+        
+        <h2>🎯 Fonctionnalités Principales</h2>
+        <p>Application de <strong>navigation GPS temps réel</strong> concurrente MapQuest/Google Maps, optimisée Dakar/Afrique de l'Ouest.</p>
+
+        <h3>🧭 Navigation Avancée</h3>
+        <table>
+            <tr><th>Mode</th><th>Fonctionnalités</th><th>Optimisations</th></tr>
+            <tr class="feature"><td>🚗 Voiture</td><td>Navigation vocale, trafic live, alternatives itinéraires</td><td>Carburant, péages, autoroutes</td></tr>
+            <tr class="feature"><td>🚶 Piéton</td><td>Temps marche, pistes cyclables, sécurité</td><td>Accessibilité PMR, zones piétonnes</td></tr>
+            <tr class="feature"><td>🚲 Vélo</td><td>Pistes cyclables, pentes, stations VLS</td><td>Batterie électrique, sécurité Dakar</td></tr>
+            <tr class="feature"><td>🚌 Transport</td><td>Horaires bus/taxi, transbordements</td><td>Dakar Dem Dikk, transports informels</td></tr>
+        </table>
+
+        <h3>📍 Recherche & POIs</h3>
+        <ul>
+            <li><strong>Recherche vocale</strong> : Adresses, commerces, stations essence, hôtels</li>
+            <li><strong>Prix carburant live</strong> : Total/Shell/ORANGE stations Dakar</li>
+            <li><strong>Multipoints</strong> : 10+ arrêts optimisés (livraisons, circuits touristiques)</li>
+            <li><strong>Partage position</strong> : Lien unique 24h (sécurité, covoiturage)</li>
+        </ul>
+
+        <h2>🗺️ Simulation Carte Interactive</h2>
+        <div class="map-demo" id="mapDemo">
+            <div class="controls">
+                <button onclick="startNavigation()">🚗 Démarrer Navigation</button>
+                <button onclick="showTraffic()">🟡 Trafic Live</button>
+                <button onclick="centerDakar()">📍 Dakar Center</button>
+                <button onclick="toggleDark()">🌙 Mode Nuit</button>
+            </div>
+            <div id="mapStatus" style="position: absolute; bottom: 20px; left: 20px; background: rgba(0,0,0,0.8); color: white; padding: 10px; border-radius: 10px; font-size: 14px;">
+                🗺️ Simulation carte - Cliquez boutons pour tester
+            </div>
+        </div>
+
+        <h2>⚙️ Architecture Technique Complète</h2>
+        <table>
+            <tr><th>Composant</th><th>Technologies</th><th>Performance</th></tr>
+            <tr class="tech"><td>Frontend</td><td>React Native + Mapbox GL JS</td><td>60fps, 50ms tuiles</td></tr>
+            <tr class="tech"><td>Backend</td><td>Node.js/Go + GraphQL + WebSockets</td><td>200ms routage</td></tr>
+            <tr class="tech"><td>Cartes</td><td>Mapbox Vector Tiles + OSM Dakar</td><td>100MB offline</td></tr>
+            <tr class="tech"><td>Routage</td><td>OSRM + Valhalla (multimodal)</td><td>5m précision GPS</td></tr>
+            <tr class="tech"><td>Trafic</td><td>TomTom API + Waze-like communautaire</td><td>3s recalcul</td></tr>
+        </table>
+
+        <h2>💻 Backend Python Intégré (API Simulation)</h2>
+        <div class="api-section">
+            <h3>🚀 APIs Disponibles</h3>
+            <button onclick="testRouting()">🧭 Test Routage</button>
+            <button onclick="testTraffic()">🟡 Trafic Live</button>
+            <button onclick="testPOI()">📍 POIs Dakar</button>
+            <div id="apiResult"></div>
+        </div>
+
+        <h2>📱 Fonctionnalités Utilisateurs Premium</h2>
+        <ul>
+            <li><strong>Favoris intelligents</strong> : Maison/travail/routiers fréquents</li>
+            <li><strong>Mode offline complet</strong> : Dakar + 10 régions (1GB)</li>
+            <li><strong>CarPlay/Android Auto</strong> : Navigation voiture native</li>
+            <li><strong>Wear OS</strong> : Vibrations virages + alertes trafic</li>
+            <li><strong>Alertes personnalisées</strong> : Radar, travaux, accidents</li>
+        </ul>
+
+        <div class="warning">
+            <strong>⚠️ Spécifications Techniques Critiques :</strong><br>
+            • <strong>Latence routage &lt;200ms</strong> (95% percentile)<br>
+            • <strong>Précision GPS 5m</strong> (RTK disponible premium)<br>
+            • <strong>Offline 100%</strong> (cartes Dakar 100MB)<br>
+            • <strong>Batterie &lt;15%/h</strong> navigation active<br>
+            • <strong>RGPD strict</strong> - Pas de tracking sans consentement
+        </div>
+
+        <h2>💰 Business Model & Budget</h2>
+        <table>
+            <tr><th>Phase</th><th>Durée</th><th>Budget</th><th>Livrables</th></tr>
+            <tr><td>MVP Dakar</td><td>3 mois</td><td>50k€</td><td>Cartes + Routage basique</td></tr>
+            <tr><td>Trafic Live</td><td>4 mois</td><td>80k€</td><td>APIs TomTom + Communautaire</td></tr>
+            <tr><td>Premium</td><td>3 mois</td><td>40k€</td><td>CarPlay + Offline complet</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>10 mois</strong></td><td><strong>170k€</strong></td><td><strong>App complète</strong></td></tr>
+        </table>
+
+        <div class="footer">
+            <p><strong>✅ NAVIQUEST - CONCURRENCE MAPQUEST/GOOGLE MAPS</strong></p>
+            <p>Optimisée Dakar/Sénégal - Multimodal - Trafic Live - Offline - 2026</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
